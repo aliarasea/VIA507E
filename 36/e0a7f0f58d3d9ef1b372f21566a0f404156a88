@@ -1,0 +1,35 @@
+src/via507e/examples/1_reddy_mikks_cozumu.pdf
+  s_a5cedde1891385::t_9a65c9d9e067f8 1-463
+src/via507e/examples/2_farmer_ekim_optimizasyonu_cozumu.pdf
+  s_a5cedde1891385::t_127c4562f71b91 1-505
+src/via507e/examples/3_cam_fabrikasi_optimizasyon_cozumu.pdf
+  s_a5cedde1891385::t_089095ef50bc34 1-606
+"src/via507e/notebooks/1 - Linear_Regression.ipynb"
+  s_5facd5b333406c::t_8e72bd3e9b4f1f 1-4305
+src/via507e/notebooks/UnconstrainedNonLinear.ipynb
+  s_5facd5b333406c::t_cdd46ba774622f 1-100
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "36e0a7f0f58d3d9ef1b372f21566a0f404156a88",
+  "prompts": {},
+  "sessions": {
+    "s_5facd5b333406c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1cc4c-26e6-7343-9e52-0adfb0f128f0",
+        "model": "gpt-5.6-luna"
+      },
+      "human_author": "Ali Aras <aliaras@outlook.com>"
+    },
+    "s_a5cedde1891385": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "d82038b2-db99-4b2e-a542-543a9a8a437e",
+        "model": "claude-haiku-5-5"
+      },
+      "human_author": "Ali Aras <aliaras@outlook.com>"
+    }
+  }
+}
