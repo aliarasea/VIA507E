@@ -1,0 +1,22 @@
+pyproject.toml
+  h_b1a61064d52deb 10-15
+"src/via507e/notebooks/2 - Naive Bayes and KNN.ipynb"
+  h_b1a61064d52deb 1-1334
+src/via507e/notebooks/BlendingModel.ipynb
+  h_b1a61064d52deb 305
+test.ipynb
+  h_b1a61064d52deb 1-175
+uv.lock
+  h_b1a61064d52deb 4-11,104-112,131-208,239-292,361-372,403-548,561-569,579-640,650-702,724-785,871-879,940-1059,1083-1091,1127-1135,1140-1145,1154-1159
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "cab40985cdf9ffc32b1e20c04339fb16fa5d1b90",
+  "prompts": {},
+  "humans": {
+    "h_b1a61064d52deb": {
+      "author": "Ali Aras <aliaras@outlook.com>"
+    }
+  }
+}
