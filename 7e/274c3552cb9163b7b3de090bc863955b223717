@@ -1,0 +1,19 @@
+.gitignore
+  s_f8afc6f3195761::t_3b7caeaebbedfe 2-4
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "7e274c3552cb9163b7b3de090bc863955b223717",
+  "prompts": {},
+  "sessions": {
+    "s_f8afc6f3195761": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "76500bc9-4868-4236-bd04-68537b304cca",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Ali Aras <aliaras@outlook.com>"
+    }
+  }
+}
