@@ -1,0 +1,14 @@
+.gitignore
+  h_b1a61064d52deb 5
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "ddc3eeccc08ab864ca0b6e957308dde4b63579c6",
+  "prompts": {},
+  "humans": {
+    "h_b1a61064d52deb": {
+      "author": "Ali Aras <aliaras@outlook.com>"
+    }
+  }
+}
