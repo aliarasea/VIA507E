@@ -3,3 +3,6 @@
 # Lecture recordings (too large for git)
 *.mp4
 src/via507e/lectures/~*.pptx
+src/via507e/lectures/~*.docx
+src/via507e/data/~*.docx
+src/via507e/data/~*.pptx
